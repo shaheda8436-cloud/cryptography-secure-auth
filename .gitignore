@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Generated secrets and local demo output
+local_keys/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
